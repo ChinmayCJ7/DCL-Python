@@ -1,0 +1,16 @@
+Syntax of Lambda
+Lambda arguments : expression
+
+key rules 
+
+no function name
+no return keyword
+expression result is returned automatically
+only ONE expression allowed
+
+
+
+Calling a Lambda Function
+
+Approach 1 --- Assingn to Variable
+Approach 2 --- Direct Call
