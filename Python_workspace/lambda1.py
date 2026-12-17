@@ -23,8 +23,8 @@ print((lambda n:n%2==0)(4))
 
 
 
-def square(n):
-    return n**2
+# def square(n):
+#     return n**2
 
 
 def transform(fun,col):
@@ -37,4 +37,6 @@ def transform(fun,col):
 
 l = [10,20,30,40]
 
-print(transform(square,l))
+# print(transform(square,l))
+
+print(transform(lambda n:n**2,l))  # using of lambda bucause to reduse of crating function
