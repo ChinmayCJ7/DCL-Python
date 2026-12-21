@@ -14,3 +14,44 @@ Calling a Lambda Function
 
 Approach 1 --- Assingn to Variable
 Approach 2 --- Direct Call
+
+1) map function:
+    Predefined HOF
+        Applies a given to each item in iterable.
+        returs a map object (an iterator).
+        "uses for applying common tranformation logic to each ele of creation"
+        Syntax:
+                map(function, iterable)
+                - function -> shud takes one argument and return one value
+                - iterable -> sequence (list, tuple, rtc).
+
+2)  Filter Function:
+        Filter out elements from an iterable based on a condition.
+        returns a filter object(an iterator)
+        filters only those elements where the function returns returns True and adds it into filter object
+        Syntax:
+                filter(function, iterable)
+                - function -> this function must take 1 parameter and must return True or False.
+                - iterable -> sequence.
+
+3)  reduce Function:
+        It's a function from functools module (from functools import reduce).
+        It Applies a function "cumulatively" to the items of an iterable, reducing them to a single value.
+        Syntax:
+                from functools import reduce
+                reduce(function, iterable)
+
+                function -> a function thst takes two arguments and shud return a Single value
+                - takes two arguments
+                - returns one value 
+4)  Comprehensions:
+        they are python's way of writing loops that produce collections in a compact readable form.
+        it combines -> iteration + tranformation +filtering
+
+
+
+        => 3 types of Comprehensions:
+                1) list Comprehensions
+                        earier way to create list (tranformation + filtering)
+                2) set Comprehensions
+                3) dict Comprehensions
