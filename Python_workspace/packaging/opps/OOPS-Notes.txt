@@ -1,0 +1,24 @@
+OOPS
+-> In Python, we can writen program without class, but time large scale project oops in needed
+
+
+-> baseed on 2 concepts and 4 principles 
+1) class
+2) object/instance
+
+4 principles
+1) Encapsulation
+2) Inheritance
+3) Polymorphisam
+4) 
+
+
+object-Oriented 
+-> Representing everything in prog in the from of object that store data(states) and perfrom actions(behaviours)
+
+
+Syntax for userdefined class ->
+
+
+class ClassName:
+    pass

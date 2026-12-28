@@ -1,0 +1,30 @@
+__name__
+
+    it provides name of the module
+    if module is Directly executed or if that module executed as result of importing, __name__ gets initialised.
+    -> if the module is executed Directly => __name__ will bw set '__main__'
+    -> if the module is executed as a result of In=mporting => __name__ will be set to actual module name
+
+
+Note: To prevents Certain code from executing whenever a module is imported, that certain code should be placed inside  a conditional block
+
+                        if __name__=='__main__':
+                            #test code
+
+1) if module execues Directly, test code should run
+2) if module execues indirectly becausing of importing, it should not run
+
+
+=> 2) __file__ 
+  -> it shows the full path of that module/file, which is currently being executed at the moment.
+
+=> 3) __package__
+    -> it is used by import system which tells to which packege name of currently executing module
+
+
+=> 4) __cached 
+    -> it stores the full file path of the bytecode generated for that module
+
+=>5) __doc__ 
+    -> doc string -> string writte at very beginning of a module or clsss, or function, or method 
+    -> used for documentation purpose and to all 

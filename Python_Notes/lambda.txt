@@ -44,14 +44,39 @@ Approach 2 --- Direct Call
                 function -> a function thst takes two arguments and shud return a Single value
                 - takes two arguments
                 - returns one value 
-4)  Comprehensions:
+4)  Comprehentions:
         they are python's way of writing loops that produce collections in a compact readable form.
         it combines -> iteration + tranformation +filtering
 
 
 
-        => 3 types of Comprehensions:
-                1) list Comprehensions
+        => 3 types of Comprehentions:
+                1) list Comprehentions
                         earier way to create list (tranformation + filtering)
-                2) set Comprehensions
-                3) dict Comprehensions
+                2) set Comprehentions
+                3) dict Comprehentions
+
+
+                        List Comprehentions Syntax:
+                        1) [exp for var in swq]
+                        2) [exp for var in seq if condition]
+                        3) [true_exp if condition else False_exp for var in seq]
+
+
+                        Set Comprehentions Syntax:
+                        1) {exp for var in sequence}
+                        2) {expression for var sequence if condition}
+                        3) {true exp if condition else False_exp for var in sequence}
+
+
+                        Dict Comprehensions Syntax:
+                        nd = {keyexpression, valueexpression for variable in sequence}
+
+                        1st Syntax for tranformation only general Syntax
+                        d1 ={key _exp : value_exp for item in iterable}
+
+                        2nd Syntax for filtering only 
+                        d2 ={k : v for item in collections if condition}
+
+                        3rd Syntax for conditional 
+                        d3 = {k : (v1 if condition)}
