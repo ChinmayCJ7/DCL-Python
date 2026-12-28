@@ -22,3 +22,15 @@ Syntax for userdefined class ->
 
 class ClassName:
     pass
+
+object -> Inheritance of a class
+-> it repre real word(student, employee) or logical entity (int,list, str obj) that has and behaviours
+instantiation -> process of creating instance of a class
+-> note: to create an object, class must be created  
+
+
+Syntax =>
+instancereferance = ClassName()
+
+-> using one class -> we can create multiple instances and each instance is independent entity
+-> changes made to 1 instance DOES NOT affect other instance
