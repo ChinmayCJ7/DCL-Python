@@ -1,0 +1,44 @@
+Memory Allocation wrt class and Instances
+
+
+-> When class is defined, class dictionary gets created and inside it variable and methodes of that class is stored in the form of key and values
+-> When Instances is created, instence dictionary gets created and inside it instence data is stored in the form of key and values, it will have a reference to class
+
+
+
+NOTE: print(ClassName.__dict__) # 
+      print(obj_ref.__dict__)
+
+
+variables wrt class and object scope
+1) class variable
+2) Instance variables
+
+
+
+1)-> class variables defined inside a class but outsice all methods 
+syntax:
+
+-outside the class, it can be defined using the ClassName,
+        syntax: ClassName.variablename=values
+->all class variables are stored inside class dictionary
+-if any value is common for all instenceas, it shud be made as classvariable
+-how to access a class variable
+        ->ClassName.variablename
+        ->instanceref.variablename
+-modification of class variable will affact all the instences
+        ->ClassName.variablename = newvalue
+
+
+
+2) instance variable -> varianles decleared/defined using instance reference
+    -> instance creation is mandatory to declare instance variables.
+   syntax:
+            instance_reference.variable_name=value
+    ->one copy fro each instance, created separately for each instance
+    ->if a variable is unique for each object, only then make it as a instance variable
+    ->instance variables are stored inside instance dictionary
+    ->we can ACCESS and MODIFY an instance variable
+            accessing -> using instance variable
+            modifying => instanceref.variablename=newvalue
+    ->modifying instance variable will affact only that specific instance 
