@@ -1,0 +1,111 @@
+constructor-Initialiser                                                                 30/12/26
+                                                                                          wed
+
+-it is a block of code / special dunder method used to declare and Initialize instance variables of an instance
+
+-syntax
+
+-the constructor/Initializer must be written withiin the class and its name should be __init__(self)
+-self is the conventional name for the first parameter in constructor and it refers to the current invoking instance
+-using self parameter inside the constructor, we create and initialise instance variables using syntax
+                            -> self.variablename=value
+->__init__() is normally executed automatically when an instance is created.
+->If there are 'n' required parameters including self, we normallyprovide 'n-1' arguments during normal instance creation.
+
+
+
+
+Types of constructor
+
+1) Default constructor
+  -it will not be written by user inside the class
+  -if the programmer does not define an __init__(), Python provides the Default initialization behavior and no initialization arguments are needed for in to be executed.
+
+2) custom constructor
+  -A constructor/Initialiser explicitly defined by programmer inside the class is called a custom constructor.
+
+2.1)custom nonparameterised constructor 
+   -It has only self as a parameter.
+   -used when no external values need to be passed during object creation.
+
+2.2)custom parameterised constructor
+   -An Initializer thst has self plus one or more additional parameters.
+   -if there are "n" required parameters 
+
+Methods=> Any function defined inside a class,
+Based on how methods work with instance and class, 3 types
+
+1)class methods
+2)instance Methods
+3)static Methods
+
+1) class methods
+-> which belongs to the class itself, not to the instance
+-> this method works on class level data and not on instance
+-> it receives the class reference as the 1st parameter refered to cls
+-> class method is declared using @classmethod decorator just above the methode
+
+syntax:
+
+class ClassName:
+  @classmethod
+  def methodename(cls,para1,para2):  #if 'n' para
+    #Access or Modify
+      class variable
+
+ClassName.methodename()
+
+-> if there are "n" parameters in the class methode, we should pass "n-1" arguments during the class method calling
+-> A class method can ACCESS and MODIFY the class variables 
+-> accessing a class method using ClassName.ClassName()
+
+
+
+
+
+2)instance methode 
+
+->which belongs to the instance 
+->this method works on instance specific data
+->it receives the current instance reference as the 1st parameter referred to self
+
+syntax:
+
+class ClassName:
+  def methodname(self,para1,para2,...)
+    # Access or Modify
+      Instance variables
+
+
+obj=ClassName()
+obj.methodename(arg1,arg2,...)
+
+
+-> if there are "n" parameters in the instance method, we should pass "n-1" arguments during the instance methode calling
+-> A instance method can ACCESS and MODIFY the instance variables
+-> accessing a instance methode using instanceref.instancemethodname()
+
+3)static method
+-> DO NOT depend on class or instance
+-> this method does NOT operate on class or instance data
+-> it DOES NOT resive self or cls as the 1st parameter
+-> it should be defined using@staticmethod decorator above that methode
+
+
+Syntax:
+
+class ClassName:
+
+  @staticmethod
+  def method_name(para1,para2,....):
+    #method body/logic
+
+
+ClassName.method_name(arg1,arg2,....) #can call using ClassName 
+reference=ClassName()
+reference.methode_name(arg1,arg2,...) #can call using instance ref 
+
+
+-> if n parameter are paresent in the static method, n arguments has to be passed ehile calling static method
+
+-> A static method can be call
